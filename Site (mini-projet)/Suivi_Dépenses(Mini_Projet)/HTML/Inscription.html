@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../CSS/img/logo-title.png"/>
+  <link rel="stylesheet" href="../../bootstrap-5.0.2-dist/css/bootstrap.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../CSS/style_inscription.css">
+  <title>Document</title>
+</head>
+<body class="">
+  
+<thead class="nav-container">
+  <nav class="navbar navbar-expand-lg p-0">
+    <div class="container-fluid px-0">
+      <div class="ms-4 mt-1"><a href="#"><img class="navbar-brand logo" src="../CSS/img/logo1.png" alt="BEZTAM"></a></div>
+      <div>
+        <ul class="nav justify-content-end me-2">
+          <li class="nav-item "><a class="nav-link fw-bold px-5" href="#">About</a></li>
+          <li class="nav-item "><a class="nav-link fw-bold px-5" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</thead>
+<tbody class="">
+  <div class="container  p-0">
+    <div class="row  ">
+      <div class="col-xxl-6 col-md-6 text-center justify-content-center px-0 bg-white mt-3 rounded-3 main-container ">
+        <div class="fs-2 fw-bold pt-2"><strong>Gérez votre argent <br /> facilement !</strong></div>
+        <form action="../PHP/Connexion/Inscription/Traitement_inscription.php " method="post">
+        <div class="row text-center mx-4 px-3 mt-1 input-nom ">
+          <div class="input-box col-6 "><input type="text" name="prenom" placeholder="Prenom"></div>
+          <div class="input-box col-6 "><input type="text" name="nom" placeholder="Nom"></div>
+        </div>
+        <div class="row">
+          <div class="input-box "><input type="email" name="mail" placeholder="Email"></div>
+        <div class="input-box "><input type="password" name="md" placeholder="Mot de passe (plus de 8 caractère)"></div>
+        <div class="input-box "><input type="password" name="cmd" placeholder="Confirmez le mot de passe"></div>
+        <div class="input-btn "><button type="submit" value="s'inscrire"> S'inscrire </button></div>
+        <p class="mt-2"> Tu es deja enregistrer ?<a href="connexion.html"> se connecter</a></p>
+        </div>
+      </form>
+      </div>
+    </div>
+  </div>
+  <div class="bgd position-absolute top-50 start-50 translate-middle">
+  </div>
+  <footer class="container-fluid">
+    <div class="col mx-auto" style="color: #ffffff;">Faculté des Sciences et Techniques Béni Mellal 2023 </div>
+  </footer>
+</tbody>
+</body>
+</html>
